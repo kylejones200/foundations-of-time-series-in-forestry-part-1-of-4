@@ -11,14 +11,7 @@ Forests are vulnerable to fire. Historical fire records help identify high-risk 
 
 Forestry time series work draws from several key sources. Satellite imagery offers consistent, long-term observation. Landsat has archived forest changes since the 1970s. MODIS provides daily coverage of global vegetation. Sentinel-2 offers fine-grained, multispectral imagery updated every five days. Climate data sets contextualize these observations. NOAA and ECMWF supply historical weather patterns, while local stations give high-resolution ground truth. Field inventory data complements remote sensing. Agencies like the US Forest Service conduct repeated surveys that measure growth, mortality, and biomass. Fire detection systems such as VIIRS and GOES track active fires in near real time. These datasets, though diverse, form coherent narratives when analyzed as time series.
 
-## About
 
-Place the code for this article in this repository.
-The original article export is saved as `article.md`.
-
-## Files
-
-Add your `.ipynb`, `.py`, `.yaml`, `.js`, `.ts`, or other project files here.
 
 ## Disclaimer
 
